@@ -10,6 +10,27 @@
             </Attribute>
           </value>
         </entry>
+        <entry key="\cleaning\Encoded_Video_Games.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\cleaning\Features.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\cleaning\Out_34.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
         <entry key="\cleaning\Video_Games.csv">
           <value>
             <Attribute>
